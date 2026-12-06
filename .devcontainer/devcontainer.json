@@ -1,1 +1,1 @@
-{"features":{"ghcr.io/devcontainers/features/docker-in-docker:2":{}},"image":"mcr.microsoft.com/devcontainers/base:ubuntu","name":"PLE Agent Harness"}
+{"features":{"ghcr.io/devcontainers/features/docker-in-docker:2":{}},"image":"mcr.microsoft.com/devcontainers/base:ubuntu-24.04","name":"PLE Agent Harness"}
